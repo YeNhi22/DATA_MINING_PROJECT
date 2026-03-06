@@ -1,0 +1,33 @@
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.Python
+env/
+venv/
+ENV/
+env.bak/
+venv.bak/
+
+# Jupyter Notebook
+.ipynb_checkpoints/
+*.ipynb_checkpoints
+
+# Dữ liệu
+data/raw/
+*.csv
+*.parquet
+
+# Outputs
+outputs/figures/
+outputs/tables/
+outputs/notebooks/
+outputs/reports/
+
+# IDEs
+.vscode/
+.idea/
+
+# File cấu hình local (nếu có)
+.env
