@@ -30,53 +30,58 @@ Dự án sử dụng bộ dữ liệu **AAVE Cryptocurrency Historical Data** t�
 ---
 
 ## 📁 Cấu trúc thư mục
-DATA_MINING_PROJECT/
-│
-├── 📂 configs/ # Thư mục chứa cấu hình
-│ └── params.yaml # Tất cả tham số của dự án
-│
-├── 📂 data/ # Dữ liệu
-│ ├── 📂 raw/ # Dữ liệu gốc (coin_Aave.csv)
-│ └── 📂 processed/ # Dữ liệu sau tiền xử lý
-│
-├── 📂 notebooks/ # Jupyter notebooks cho báo cáo
-│ ├── 01_eda.ipynb # Phân tích khám phá dữ liệu
-│ ├── 02_preprocess_feature.ipynb # Tiền xử lý và tạo đặc trưng
-│ ├── 03_clustering.ipynb # Phân cụm thị trường
-│ ├── 04_association_rules.ipynb # Khai phá luật kết hợp
-│ └── 05_forecasting_evaluation.ipynb # Dự báo và đánh giá
-│
-├── 📂 src/ # Mã nguồn chính (modules)
-│ ├── 📂 data/
-│ │ ├── init.py
-│ │ ├── loader.py # Load dữ liệu
-│ │ └── preprocessor.py # Tiền xử lý
-│ ├── 📂 features/
-│ │ ├── init.py
-│ │ └── builder.py # Xây dựng đặc trưng
-│ ├── 📂 mining/
-│ │ ├── init.py
-│ │ ├── clustering.py # Phân cụm
-│ │ └── association.py # Luật kết hợp
-│ ├── 📂 models/
-│ │ ├── init.py
-│ │ └── forecasting.py # Dự báo chuỗi thời gian
-│ └── 📂 evaluation/
-│ ├── init.py
-│ └── metrics.py # (Tùy chọn) Các hàm đánh giá
-│
-├── 📂 scripts/ # Scripts tự động hóa
-│ ├── run_pipeline.py # Chạy toàn bộ pipeline
-│ └── run_papermill.py # Chạy tất cả notebooks
-│
-├── 📂 outputs/ # Kết quả đầu ra
-│ ├── 📂 figures/ # Biểu đồ
-│ ├── 📂 tables/ # Bảng kết quả
-│ └── 📂 reports/ # Báo cáo cuối cùng
-│
-├── requirements.txt # Các thư viện cần thiết
-├── .gitignore # Các file không cần commit
-└── README.md # Bạn đang đọc đây!
+
+📁 **configs/** - cấu hình và tham số  
+  └── 📄 params.yaml  
+
+📁 **data/** - bộ dữ liệu gốc và đã xử lý  
+  ├── 📁 raw/  
+  └── 📁 processed/  
+
+📁 **dataraw/** - nơi lưu dữ liệu thu thập thô  
+
+📁 **notebooks/** - các notebook phân tích theo bước  
+  ├── 📓 01_eda.ipynb - Phân tích khám phá dữ liệu  
+  ├── 📓 02_preprocess_feature.ipynb - Tiền xử lý và tạo đặc trưng  
+  ├── 📓 03_clustering.ipynb - Phân cụm thị trường  
+  ├── 📓 04_association_rules.ipynb - Khai phá luật kết hợp  
+  └── 📓 05_forecasting_evaluation.ipynb - Dự báo và đánh giá  
+
+📁 **outputs/** - kết quả, hình vẽ, báo cáo  
+  ├── 📁 figures/ - Biểu đồ  
+  ├── 📁 tables/ - Bảng kết quả  
+  └── 📁 reports/ - Báo cáo cuối cùng  
+
+📁 **scripts/** - kịch bản tiện ích  
+  ├── 🐍 run_pipeline.py - Chạy toàn bộ pipeline  
+  └── 🐍 run_papermill.py - Chạy tất cả notebooks  
+
+📁 **src/** - mã nguồn chính  
+  ├── 📁 data/ - loader, preprocessor  
+  │   ├── 🐍 __init__.py  
+  │   ├── 🐍 loader.py  
+  │   └── 🐍 preprocessor.py  
+  ├── 📁 evaluation/ - đánh giá mô hình  
+  │   ├── 🐍 __init__.py  
+  │   └── 🐍 metrics.py  
+  ├── 📁 features/ - xây dựng đặc trưng  
+  │   ├── 🐍 __init__.py  
+  │   └── 🐍 builder.py  
+  ├── 📁 mining/ - clustering & association  
+  │   ├── 🐍 __init__.py  
+  │   ├── 🐍 clustering.py  
+  │   └── 🐍 association.py  
+  ├── 📁 models/ - forecasting, …  
+  │   ├── 🐍 __init__.py  
+  │   └── 🐍 forecasting.py  
+  └── 📁 visualization/ - hàm vẽ  
+      ├── 🐍 __init__.py  
+      └── 🐍 plotter.py  
+
+
+📄 **requirements.txt** - thư viện cần cài  
+📄 **.gitignore** - các file không cần commit  
+📄 **README.md** - bạn đang đọc đây!
 
 
 ---
